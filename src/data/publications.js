@@ -5,10 +5,17 @@
 export const publications = [
   // Preprints & under review
   {
+    year: 2026, category: "preprint",
+    title: "ShotFix: Agentic Tree Search for Multi-Shot Video Generation",
+    authors: "Hyomin Kim, Seohwan Yun, Ye Rin Kim, Donghwan Chi, Yongjin Kim, Doyup Lee, Sungwoong Kim†",
+    venue: "Under review at CVPR 2026",
+    links: { paper: "https://arxiv.org/pdf/2612.16083" },
+  },
+  {
     year: 2026, category: "preprint", firstAuthor: true, selected: true,
     title: "RetroPlanner: Multi-Route Expansion and Multi-Objective Reasoning for LLM-Based Retrosynthesis Planning",
     authors: "Ye Rin Kim, Yongjun Jeong, Seongjun Yun, Hanbum Ko, Soohyun Oh, Sungbin Lim†, Sungwoong Kim†",
-    venue: "Under review at ICLR 2027",
+    venue: "arXiv preprint",
     links: { paper: "https://arxiv.org/abs/2610.16391" },
   },
 
