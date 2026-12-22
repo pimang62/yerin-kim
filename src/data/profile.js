@@ -28,7 +28,8 @@ export const profile = {
 
 // "news" renders on the home page. Only the big ones, most recent first.
 export const news = [
-  { date: "2026-10", text: "New first-author paper, RetroPlanner, is on arXiv and under review at ICLR 2027." },
+  { date: "2026-12", text: "New preprint, ShotFix, is on arXiv and under review at CVPR 2026." },
+  { date: "2026-10", text: "New first-author paper, RetroPlanner, is on arXiv." },
   { date: "2026-10", text: "MolDesignBench was accepted to COLM 2026, and RetroReasoner to Findings of EMNLP 2026." },
   { date: "2026-09", text: "FiRe was accepted to NeurIPS 2026." },
   { date: "2025-12", text: "ReactionReasoner was accepted at the NeurIPS 2025 Workshop on AI for Science (AI4Science)." },
